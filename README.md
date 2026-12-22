@@ -16,7 +16,20 @@
 
 ---
 
-## 导出成果目录结构（三端统一格式）
+## 导出成果保存位置与目录结构（三端统一格式）
+
+### 1. 运行结果保存在哪里？
+
+各平台脚本均支持自定义输出路径；若运行时未手动指定输出路径，则保存在以下默认目录：
+
+| 平台脚本 | 自定义保存路径参数（推荐） | 未传该参数时的默认保存路径 |
+|---|---|---|
+| **macOS** (`./macos_extract_key.sh`) | `--out ./export`（保存在当前目录下的 `export/`） | `~/wx-macos-work/export`（即 `/Users/<用户名>/wx-macos-work/export`） |
+| **Windows** (`.\windows_extract.ps1`) | `-OutDir .\export`（保存在当前目录下的 `export\`） | `%USERPROFILE%\wx-win-work\export`（即 `C:\Users\<用户名>\wx-win-work\export`） |
+| **Android** (`python3 android_export.py`) | `--out ./export_android` | `./export_android`（当前命令所在目录下的 `export_android/`） |
+| **单独 JSON 转 TXT** (`python3 export_to_txt.py`) | `--out ./export` | `./export`（当前命令所在目录下的 `export/`） |
+
+### 2. 输出目录内部结构
 
 无论从哪个平台提取，最终生成的文字记录结构完全一致：
 
