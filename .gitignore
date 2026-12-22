@@ -1,0 +1,36 @@
+# 严禁将任何聊天记录、数据库、密钥、导出文本或临时环境提交到仓库
+export/
+export_*/
+wx-macos-work/
+txt_*/
+db_storage*/
+
+# 数据库与密钥
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.key
+*.secret
+all_keys.json
+
+# 导出产物
+*messages*.json
+*messages*.html
+*.csv
+*.txt
+*.xlsx
+
+# Python 与工具源码缓存
+venv/
+.venv/
+__pycache__/
+*.pyc
+chatlog-keeper*/
+*.zip
+*.dmg
+*.app/
+
+# macOS 系统文件
+.DS_Store
